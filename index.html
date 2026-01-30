@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Yu-Gi-Oh Jo-Ken-Po</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="game-container">
+
+    <h1>🃏 Yu-Gi-Oh Jo-Ken-Po</h1>
+
+    <section class="score-board">
+      <div>
+        <h3>Você</h3>
+        <span id="playerScore">0</span>
+      </div>
+
+      <div>
+        <h3>CPU</h3>
+        <span id="computerScore">0</span>
+      </div>
+    </section>
+
+    <section class="arena">
+      <div class="card-area">
+        <h4>Sua Carta</h4>
+        <div id="playerCard" class="card-slot">?</div>
+      </div>
+
+      <div class="card-area">
+        <h4>CPU</h4>
+        <div id="computerCard" class="card-slot">?</div>
+      </div>
+    </section>
+
+    <p id="result" class="result-text">Escolha sua carta</p>
+
+    <section id="cards" class="cards-container">
+      <!-- Botões das cartas via JS -->
+    </section>
+
+    <button id="resetBtn">🔄 Reiniciar Jogo</button>
+
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
